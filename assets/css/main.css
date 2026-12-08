@@ -1,0 +1,147 @@
+.hero {
+  padding: 68px 0 64px;
+  background: radial-gradient(
+    ellipse at 82% 60%,
+    #38211f 0,
+    transparent 53%
+  );
+}
+
+.hero .wrap {
+  display: grid;
+  grid-template-columns: 1.08fr 1fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.eyebrow {
+  margin: 0 0 16px;
+  color: var(--gold);
+  font-size: 0.875rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.hero p:not(.eyebrow) {
+  max-width: 53ch;
+  color: var(--muted);
+  font-size: 1.12rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 26px;
+}
+
+.hero img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 1.25;
+  object-fit: cover;
+  border: 1px solid #654335;
+  border-radius: 22px;
+  box-shadow: 0 24px 65px #0008;
+}
+
+.benefits {
+  border-block: 1px solid var(--line);
+  background: #151721;
+}
+
+.benefits .wrap {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  padding-block: 20px;
+}
+
+.benefits span {
+  font-size: 0.94rem;
+  font-weight: 700;
+}
+
+.benefits span::before {
+  content: "✓";
+  color: var(--gold);
+  margin-right: 9px;
+}
+
+@media (max-width: 930px) {
+  .hero .wrap {
+    gap: 24px;
+  }
+}
+
+@media (max-width: 760px) {
+  .hero {
+    padding-block: 42px;
+  }
+
+  .hero .wrap {
+    grid-template-columns: 1fr;
+  }
+
+  .hero img {
+    max-height: 390px;
+    object-position: center 40%;
+  }
+
+  .benefits .wrap {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.benefits {
+  overflow: hidden;
+}
+
+.track,
+.group {
+  display: flex;
+  width: max-content;
+}
+
+.group {
+  flex: 0 0 auto;
+  min-width: 100vw;
+  justify-content: space-around;
+  gap: 3rem;
+  padding: 20px 1.5rem;
+}
+
+.opening-screen {
+  min-height: calc(100vh - var(--altura-cabecalho, 85px));
+  min-height: calc(100dvh - var(--altura-cabecalho, 85px));
+  display: flex;
+  flex-direction: column;
+}
+
+.opening-screen .hero {
+  flex: 1;
+  display: grid;
+  align-items: center;
+}
+
+
+@media (max-height: 800px) {
+  .hero {
+    padding-block: clamp(12px, 3vh, 24px);
+  }
+}
+
+@media (max-width: 760px) {
+  .hero {
+    padding-block: 16px;
+  }
+
+  .hero .wrap {
+    gap: 14px;
+  }
+
+  .hero img {
+    height: clamp(80px, 20dvh, 220px);
+  }
+}
